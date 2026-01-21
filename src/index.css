@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html { scroll-behavior: smooth; }
+
+@layer base {
+  body { @apply bg-skola-bg text-skola-text; }
+}
+
+@layer components {
+  .container-pad { @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8; }
+  .glass { @apply bg-skola-surface/70 backdrop-blur border border-skola-border shadow-soft; }
+  .badge { @apply inline-flex items-center gap-2 rounded-full border border-skola-border bg-skola-surface/60 px-3 py-1 text-sm text-skola-muted; }
+  .link { @apply text-skola-text/80 hover:text-skola-text transition; }
+}
